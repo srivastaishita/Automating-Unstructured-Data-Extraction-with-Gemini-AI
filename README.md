@@ -24,5 +24,7 @@ Unlike traditional OCR solutions that rely on rigid, coordinate-based bounding b
 * **File Management:** Python Native `os` and `glob` modules
 
 ---
-**Result: **
-<img width="1878" height="881" alt="Screenshot 2026-05-23 001854" src="https://github.com/user-attachments/assets/1c39d0f1-52df-4ffe-a3f4-c31933b9108a" />
+**Result:**
+<img width="1858" height="712" alt="Screenshot 2026-05-23 003028" src="https://github.com/user-attachments/assets/3dc96b67-2cda-4b59-93da-aadc7c4e3e9c" />
+
+
